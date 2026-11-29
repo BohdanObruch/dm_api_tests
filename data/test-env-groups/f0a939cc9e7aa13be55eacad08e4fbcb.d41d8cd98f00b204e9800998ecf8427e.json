@@ -1,1 +1,1 @@
-{"id":"f0a939cc9e7aa13be55eacad08e4fbcb.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.api.game.test_game#test_delete_game_not_found_returns_410","name":"test_delete_game_not_found_returns_410","status":"failed","testResultsByEnv":{"default":"b11f0a73b810705dd573f14a7316d370"}}
+{"id":"f0a939cc9e7aa13be55eacad08e4fbcb.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.api.game.test_game#test_delete_game_not_found_returns_410","name":"test_delete_game_not_found_returns_410","status":"broken","testResultsByEnv":{"default":"fae481ac7f8bb06c53b0b70d7ea7d494"}}

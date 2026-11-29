@@ -1,1 +1,1 @@
-{"id":"9752f86efc15d79160b972deaaf2744c.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.api.game.test_game#test_get_tags","name":"test_get_tags","status":"failed","testResultsByEnv":{"default":"4bad352f8e84f39a38fd579cff5c389a"}}
+{"id":"9752f86efc15d79160b972deaaf2744c.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.api.game.test_game#test_get_tags","name":"test_get_tags","status":"broken","testResultsByEnv":{"default":"da287c0b5193131841e27437fbb51cdc"}}

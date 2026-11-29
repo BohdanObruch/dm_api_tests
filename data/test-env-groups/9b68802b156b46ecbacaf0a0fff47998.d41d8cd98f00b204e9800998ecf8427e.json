@@ -1,1 +1,1 @@
-{"id":"9b68802b156b46ecbacaf0a0fff47998.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.api.community.test_user#test_update_user_details_roundtrip","name":"test_update_user_details_roundtrip","status":"failed","testResultsByEnv":{"default":"e633d9e4a125536d694095444e20731a"}}
+{"id":"9b68802b156b46ecbacaf0a0fff47998.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.api.community.test_user#test_update_user_details_roundtrip","name":"test_update_user_details_roundtrip","status":"broken","testResultsByEnv":{"default":"f762c987c314310262cdda0e01650888"}}

@@ -1,1 +1,1 @@
-{"id":"92e6c1c5dabb1e5906b9bba7352c9ed1.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.api.game.test_game#test_get_game_not_found_returns_410","name":"test_get_game_not_found_returns_410","status":"failed","testResultsByEnv":{"default":"9bee00cd3a84f5a1eff47e11a895c049"}}
+{"id":"92e6c1c5dabb1e5906b9bba7352c9ed1.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.api.game.test_game#test_get_game_not_found_returns_410","name":"test_get_game_not_found_returns_410","status":"broken","testResultsByEnv":{"default":"1bdee3ef53e78450c0c99ae9d5571da0"}}
