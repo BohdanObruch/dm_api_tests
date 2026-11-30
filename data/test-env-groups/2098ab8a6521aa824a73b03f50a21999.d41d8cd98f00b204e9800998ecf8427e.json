@@ -1,1 +1,1 @@
-{"id":"2098ab8a6521aa824a73b03f50a21999.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.api.forum.test_topic#test_put_topic_roundtrip","name":"test_put_topic_roundtrip","status":"broken","testResultsByEnv":{"default":"73f90119f98605228aacfe1f6977b3b4"}}
+{"id":"2098ab8a6521aa824a73b03f50a21999.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.api.forum.test_topic#test_put_topic_roundtrip","name":"test_put_topic_roundtrip","status":"passed","testResultsByEnv":{"default":"9bd45797186bc440b97554a67762d578"}}

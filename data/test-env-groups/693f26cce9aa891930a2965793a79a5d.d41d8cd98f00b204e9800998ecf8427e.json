@@ -1,1 +1,1 @@
-{"id":"693f26cce9aa891930a2965793a79a5d.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.api.common.test_search_tips#test_search_empty_result","name":"test_search_empty_result","status":"broken","testResultsByEnv":{"default":"795bda6e142c76814c994f3c3c974aa1"}}
+{"id":"693f26cce9aa891930a2965793a79a5d.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.api.common.test_search_tips#test_search_empty_result","name":"test_search_empty_result","status":"passed","testResultsByEnv":{"default":"2847b9fc9f0e54d10784313eb56fb066"}}

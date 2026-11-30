@@ -1,1 +1,1 @@
-{"id":"4704bc5232f220c2a28ca2e828a9b558.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.api.game.test_game#test_get_popular_games","name":"test_get_popular_games","status":"broken","testResultsByEnv":{"default":"e1c94d894cc574448b4d1b2135dfb6f2"}}
+{"id":"4704bc5232f220c2a28ca2e828a9b558.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.api.game.test_game#test_get_popular_games","name":"test_get_popular_games","status":"passed","testResultsByEnv":{"default":"026924f4279a861ca015fca94a76a1da"}}
