@@ -1,1 +1,1 @@
-{"id":"d93adb678a7a577148ab5bf941a16833.dd932c2569ca80554dea8d02e6cca16a","fullName":"tests.api.account.test_account#test_register_duplicate_returns_400","name":"test_register_duplicate_returns_400","status":"passed","testResultsByEnv":{"default":"98ab9e7dd6e9c4d382b4b2b1fb4160ba"}}
+{"id":"d93adb678a7a577148ab5bf941a16833.dd932c2569ca80554dea8d02e6cca16a","fullName":"tests.api.account.test_account#test_register_duplicate_returns_400","name":"test_register_duplicate_returns_400","status":"passed","testResultsByEnv":{"default":"48b9960ac5ba7f53d4e952a5289f628b"}}
