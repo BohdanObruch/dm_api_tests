@@ -1,1 +1,1 @@
-{"id":"9e36d5b70f51af7b49e1854af7536f9f.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.api.account.test_login#test_logout_without_token_returns_401","name":"test_logout_without_token_returns_401","status":"passed","testResultsByEnv":{"default":"dfa07ee6c4dc9b948c0f8d251ebeaccd"}}
+{"id":"9e36d5b70f51af7b49e1854af7536f9f.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.api.account.test_login#test_logout_without_token_returns_401","name":"test_logout_without_token_returns_401","status":"passed","testResultsByEnv":{"default":"49056da747dbc5349f9304299f55c169"}}
