@@ -1,1 +1,1 @@
-{"id":"2380e73ba33954bbd6a2e640b1ffc6d8.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.api.forum.test_forum#test_get_fora_list","name":"test_get_fora_list","status":"passed","testResultsByEnv":{"default":"8311ae3ec0b985864a5d3a1a0ee1f114"}}
+{"id":"2380e73ba33954bbd6a2e640b1ffc6d8.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.api.forum.test_forum#test_get_fora_list","name":"test_get_fora_list","status":"failed","testResultsByEnv":{"default":"73d743f4e223da1dfadb221b80205965"}}
