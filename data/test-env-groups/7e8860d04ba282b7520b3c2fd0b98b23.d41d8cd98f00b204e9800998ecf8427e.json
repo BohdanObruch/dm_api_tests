@@ -1,1 +1,1 @@
-{"id":"7e8860d04ba282b7520b3c2fd0b98b23.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.api.forum.test_topic#test_like_and_unlike_topic","name":"test_like_and_unlike_topic","status":"failed","testResultsByEnv":{"default":"3490b7da8a3b60da5d7f0e7b704ef138"}}
+{"id":"7e8860d04ba282b7520b3c2fd0b98b23.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.api.forum.test_topic#test_like_and_unlike_topic","name":"test_like_and_unlike_topic","status":"passed","testResultsByEnv":{"default":"0b946c6e0c7c72748d889eb4f5b24e4b"}}
