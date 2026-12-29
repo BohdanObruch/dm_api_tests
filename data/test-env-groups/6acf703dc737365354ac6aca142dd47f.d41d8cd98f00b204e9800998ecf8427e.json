@@ -1,1 +1,1 @@
-{"id":"6acf703dc737365354ac6aca142dd47f.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.api.community.test_review#test_list_reviews","name":"test_list_reviews","status":"broken","testResultsByEnv":{"default":"8087f1f580bfce8ba5713d765b6a3d61"}}
+{"id":"6acf703dc737365354ac6aca142dd47f.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.api.community.test_review#test_list_reviews","name":"test_list_reviews","status":"passed","testResultsByEnv":{"default":"67ddbe4b38463d4c009d7f3670f606f8"}}
